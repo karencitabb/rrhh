@@ -1,0 +1,1657 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    overflow-x: hidden;
+    margin: 0 !important;
+
+    /*  evita descuadres */
+}
+
+/* ================= BODY ================= */
+body {
+
+    background: linear-gradient(to bottom, #87CEFA 0%, #40E0D0 50%, #90EE90 100%);
+    margin: 0;
+    margin: 0 !important;
+}
+
+/* ================= NAV  ================= */
+nav {
+    background: linear-gradient(90deg, #009688, #0077c2);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+    margin-bottom: 0;
+    display: block;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 60px;
+    /* 👈 espacio a los lados */
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 0 20px;
+    }
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+/* LINKS DERECHA */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+
+    margin: 0;
+    /* 🔥 ESTO LO ARREGLA */
+    padding: 0;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+.menu-btn {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    /*  clave */
+    transform: translateY(-50%);
+    /*  centrado vertical perfecto */
+
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background: linear-gradient(90deg, #0f9b8e, #0b6fa4);
+    padding: 30px 20px;
+    color: white;
+    margin-top: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* 🔥 NO TOCAMOS NAV (para no dañarlo) */
+
+    .header-inner {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.header-title {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    height: 70px;
+    object-fit: contain;
+}
+
+/* ================= BOTONES ================= */
+.btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: linear-gradient(90deg, #00c853, #00bfa5);
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* ================= TOTAL ================= */
+.badge-total {
+    display: inline-block;
+    background: linear-gradient(90deg, #00c853, #00bfa5);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin: 10px 0 20px;
+    font-size: 17px;
+}
+
+.estado {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.estado.retirado {
+    background: #fde2e2;
+    color: #b91c1c;
+}
+
+/* ================= CONTENEDOR ================= */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* 🔥 ESTO ARREGLA EL ESPACIO AZUL */
+@media (max-width: 768px) {
+    .container {
+        margin: 20px auto;
+        padding: 10px;
+    }
+}
+
+.card {
+    background: #f2f2f2;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= TITULOS ================= */
+h1 {
+    color: #0a7c6f;
+    margin-bottom: 10px;
+}
+
+/* ================= FORMULARIO ================= */
+
+/* OPCIONAL: ESPACIADO ENTRE BLOQUES */
+.form-section.clean:last-child {
+    border-bottom: none;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 🔥 fijo */
+    gap: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TARJETA IGUAL A DATOS PERSONALES */
+.form-box {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(6px);
+}
+
+.form-card {
+    background: rgba(255, 255, 255, 0.85);
+    /* 👈 blanco suave */
+    border-radius: 20px;
+    padding: 20px;
+
+    margin-bottom: 30px;
+    /* 👈 ESTE ES EL ESPACIO CLAVE */
+
+    backdrop-filter: blur(6px);
+}
+
+.form-card-header {
+    display: flex;
+    justify-content: center;
+    /* 👈 centra horizontal */
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-card-header h2 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0a7c6f;
+}
+
+/* ================= BOTONES FORM ================= */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    /* 👉 alineados a la derecha */
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* LOADER */
+.loader {
+    width: 18px;
+    height: 18px;
+    border: 3px solid white;
+    border-top: 3px solid transparent;
+    border-radius: 50%;
+    display: inline-block;
+    animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* oculto */
+.hidden {
+    display: none !important;
+}
+
+/* BOTÓN CANCELAR */
+.btn.cancel {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.btn.cancel:hover {
+    background: #d5d5d5;
+}
+
+
+
+.btn.primary:hover {
+    transform: scale(1.05);
+}
+
+/* ================= INPUTS ================= */
+input,
+select,
+textarea {
+    width: 100%;
+    height: 44px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+select,
+input {
+    text-transform: uppercase;
+}
+
+
+textarea {
+    height: auto;
+    min-height: 100px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+/* El select se ve en minúscula */
+select {
+    text-transform: uppercase;
+}
+
+/* Las opciones en mayúscula */
+select option {
+    text-transform: uppercase;
+}
+
+
+
+/* ================= CHECKBOX ================= */
+.check-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas */
+    gap: 15px;
+}
+
+.check-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: hsl(0, 0%, 100%);
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.check-card:has(input:checked) {
+    background: #c7e7e2;
+    border: 2px solid #1f7a6e;
+}
+
+.check-card input {
+    width: 16px;
+    height: 16px;
+}
+
+.check-card span {
+    font-size: 14px;
+}
+
+.check-card input:checked+span {
+    font-weight: bold;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    background: #f5f5f5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* ocultar checkbox real */
+.checkbox-card input {
+    accent-color: #0f766e;
+}
+
+/* cuando está seleccionado */
+.checkbox-card input:checked+span {
+    font-weight: bold;
+}
+
+/* efecto visual cuando está activo */
+.checkbox-card:has(input:checked) {
+    border-color: #0f766e;
+    background: #d1fae5;
+}
+
+/* ================= SERVICIOS ================= */
+/* Grid de servicios */
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas */
+    gap: 15px;
+}
+
+/* Tarjetas */
+.servicio-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    /* 👈 igual que los otros */
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.2s;
+}
+
+.servicio-card input {
+    width: 16px;
+    height: 16px;
+}
+
+.servicio-card span {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+/* ACTIVAR ESTILO IGUAL QUE ACTIVIDADES */
+.servicio-card:has(input:checked) {
+    background: #c7e7e2;
+    border: 2px solid #1f7a6e;
+}
+
+/* TEXTO EN NEGRITA AL SELECCIONAR */
+.servicio-card input:checked+span {
+    font-weight: bold;
+}
+
+/* ================= DEPENDIENTES ================= */
+
+.dependientes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* Opcional: en pantallas grandes que sean 3 */
+@media (min-width: 768px) {
+    .dependientes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ================= HIJOS ================= */
+.hijos-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.hijo-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* ================= EMERGENCIA ================= */
+#wrap_otro_relacion {
+    display: none;
+}
+
+/* ================= ALERTA DE DATOS GUARDADOS ================= */
+.alert-success {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: #f0fdf4;
+    color: #166534;
+
+    padding: 12px 25px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border: 1px solid #bbf7d0;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    opacity: 1;
+    transition: all 0.4s ease;
+}
+
+/* desaparición */
+.fade-out {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+}
+
+/* ================= DISEÑO LISTAR ================= */
+/* 🔹 SEPARACIÓN ENTRE CARDS */
+.header-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #0aa, #0a6);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* ================= VER ================= */
+.header-card h1 {
+    margin: 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* 🔷 TARJETAS */
+.card-item {
+    background: rgb(164, 241, 234);
+    padding: 15px;
+    border-radius: 12px;
+
+    /* 👇 mejora alineación */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* etiqueta */
+.card-item span {
+    font-size: 13px;
+    color: rgb(36, 36, 36);
+    margin-bottom: 6px;
+}
+
+/* valor */
+.card-item strong {
+    font-size: 24px;
+    /* 🔥 más grande */
+    font-weight: bold;
+    display: block;
+    color: #000;
+    text-transform: uppercase;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+/* 🔷 ESTADOS */
+.activo {
+    color: green;
+    font-weight: bold;
+}
+
+.retirado {
+    color: red;
+    font-weight: bold;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 🔹 HEADER */
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 🔹 BOTÓN */
+.btn-add {
+    background: #1abc9c;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background: #16a085;
+}
+
+/* 🔹 INFO */
+.info-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+
+/* 🔹 BUSCADOR */
+.info-bar input {
+    width: 250px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* 🔹 TABLA */
+.table-card {
+    box-shadow: none;
+    max-width: 1500px;
+    margin: auto;
+
+    overflow-x: auto;
+    /* 🔥 CLAVE */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-transform: uppercase;
+    /* 👈 ESTE ES EL TRUCO */
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(90deg, #009688, #0077c2);
+    color: #ffffff;
+}
+
+thead th {
+    padding: 20px 12px;
+    /* 👈 más alto */
+    font-size: 16px;
+    /* 👈 texto más grande */
+}
+
+th,
+td {
+    padding: 12px;
+}
+
+tr {
+    border-bottom: #f2f2f2;
+}
+
+tbody tr {
+    border-bottom: 3px solid rgba(0, 0, 0, 0.08);
+    /* 👈 línea delgada */
+}
+
+tr:hover {
+    background: #87CEEB;
+}
+
+
+
+/* 🔹 BOTONES */
+/* CONTENEDOR DE BOTONES */
+.acciones {
+    display: flex;
+    flex-direction: column;
+    /* 👈 uno debajo del otro */
+    gap: 8px;
+}
+
+/* BOTONES GENERALES */
+.btn-accion {
+    display: block;
+    text-align: center;
+    padding: 8px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    color: white;
+    transition: 0.2s;
+}
+
+/* VER */
+.btn-accion.ver {
+    background: linear-gradient(90deg, #00bfa5, #1de9b6);
+}
+
+/* EDITAR */
+.btn-accion.editar {
+    background: linear-gradient(90deg, #00acc1, #26c6da);
+}
+
+/* ELIMINAR */
+.btn-accion.eliminar {
+    background: linear-gradient(90deg, #e53935, #ff5252);
+}
+
+/* HOVER */
+.btn-accion:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* 🔷 CONTENEDOR DE TABS */
+.tabs {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px;
+    border-radius: 30px;
+}
+
+/* 🔷 BOTONES */
+.tab {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #1b4d4d;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+/* 🔥 HOVER BONITO */
+.tab:hover {
+    background: #00a896;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔥 ACTIVO */
+.tab.active {
+    background: linear-gradient(135deg, #00b4a0, #008c7a);
+    color: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* BOTÓN ☰ */
+    .menu-btn {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 18px;
+        z-index: 1001;
+    }
+
+    /* OCULTAR LINKS */
+    .nav-links {
+        display: none;
+    }
+
+    /* MENÚ ABIERTO */
+    .nav-links.active {
+        display: flex;
+        flex-direction: column;
+
+        position: absolute;
+        top: 70px;
+        /* 🔥 justo debajo del nav */
+        left: 50%;
+        transform: translateX(-50%);
+        /* 🔥 centrado real */
+
+        width: 90%;
+        max-width: 400px;
+
+        background: linear-gradient(180deg, #009688, #0077c2);
+        border-radius: 15px;
+        padding: 25px;
+
+        gap: 20px;
+        text-align: center;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ================= PANTALLAS GRANDES ================= */
+@media (min-width: 1200px) {
+
+    /* 🔹 Contenedor más ancho */
+    .container {
+        max-width: 1500px;
+    }
+
+    /* 🔹 SOLO formularios crecen */
+    .form-card {
+        padding: 35px 40px;
+    }
+
+    /* ❌ NO tocar .card general */
+    /* ❌ NO tocar .table-card */
+
+    /* 🔹 Formularios con más columnas */
+    .form-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+    /* 🔹 Inputs más grandes */
+    input,
+    select,
+    textarea {
+        height: 48px;
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+
+@media print {
+
+    .tabs,
+    .btn,
+    .header-card {
+        display: none !important;
+    }
+
+    .tab-content {
+        display: block !important;
+        page-break-before: always;
+    }
+}
+
+@media print {
+
+    body {
+        background: white !important;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0;
+    }
+
+    .card {
+        box-shadow: none;
+        border-radius: 0;
+        margin: 0;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr !important;
+        /* 🔥 SOLO 2 COLUMNAS */
+        gap: 10px;
+    }
+
+    .card-item {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 16px;
+        text-align: center;
+    }
+}
+
+@media print {
+    * {
+        overflow: visible !important;
+        height: auto !important;
+    }
+}
+
+/* ================= EXÁMENES FORM ================= */
+
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h3 {
+    color: #0a7c6f;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* GRID PRINCIPAL */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* CAMPOS */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+/* INPUTS BONITOS */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* FOCUS */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #00bfa5;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 191, 165, 0.2);
+}
+
+/* TEXTAREA */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* ================= CHECKBOX EXÁMENES (IGUAL A SERVICIOS) ================= */
+
+/* GRID IGUAL A SERVICIOS */
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* TARJETA */
+.checkbox-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.2s;
+}
+
+/* INPUT */
+.checkbox-card input {
+    width: 16px;
+    height: 16px;
+}
+
+/* TEXTO */
+.checkbox-card span {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+/* ACTIVO (IGUAL A SERVICIOS) */
+.checkbox-card:has(input:checked) {
+    background: #c7e7e2;
+    border: 2px solid #1f7a6e;
+}
+
+/* TEXTO EN NEGRITA */
+.checkbox-card input:checked+span {
+    font-weight: bold;
+}
+
+/* HOVER */
+.checkbox-card:hover {
+    border-color: #00bfa5;
+}
+
+/* BOTÓN */
+.btn.primary {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
+}
+
+/* BADGE ALTURAS */
+.badge-altura {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .checkbox-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= DETALLE EXAMEN PRO ================= */
+
+/* TARJETA */
+.detalle-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(6px);
+}
+
+/* GRID PRINCIPAL */
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ITEMS (igual a datos personales pero mejorado) */
+.detalle-item {
+    background: #8fd3c7;
+    padding: 18px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* TITULO PEQUEÑO */
+.detalle-item span {
+    font-size: 13px;
+    color: #1f3f3f;
+    margin-bottom: 5px;
+}
+
+/* VALOR GRANDE */
+.detalle-item strong {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    text-transform: uppercase;
+}
+
+/* FULL WIDTH */
+.detalle-item.full {
+    grid-column: 1 / -1;
+}
+
+/* BADGE ALTURAS */
+.badge-ok {
+    background: #b7e4d8;
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+/* ================= CHIPS (EXÁMENES) ================= */
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* CHIP BASE */
+.chip {
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* SI */
+.chip.ok {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+/* NO */
+.chip.no {
+    background: #fde2e2;
+    color: #b91c1c;
+}
+
+/* ================= BLOQUE TEXTO ================= */
+
+.bloque-texto {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+/* ================= LISTAS ================= */
+
+.item-linea {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.item-linea strong {
+    color: #0a7c6f;
+}
+
+.buscador-card {
+    margin-bottom: 20px;
+}
+
+.buscador-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-buscador {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.acciones-buscador {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-filtrar {
+    background: #0ea5a4;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-filtrar:hover {
+    background: #0c8a89;
+}
+
+.btn-limpiar {
+    background: #e5e7eb;
+    color: #333;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-limpiar:hover {
+    background: #d1d5db;
+}
+
+.card {
+    margin-bottom: 25px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .detalle-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+
+    /* 🔻 TEXTO GRANDE (VALORES) */
+    .card-item strong {
+        font-size: 13px !important;
+    }
+
+    /* 🔻 ETIQUETAS */
+    .card-item span {
+        font-size: 10px !important;
+    }
+
+    /* 🔻 TÍTULOS */
+    .titulo-seccion {
+        font-size: 14px !important;
+    }
+
+    /* 🔻 GENERAL */
+    body {
+        font-size: 11px;
+    }
+
+    /* 🔻 TARJETAS MÁS COMPACTAS */
+    .card-item {
+        padding: 6px !important;
+    }
+
+    /* 🔻 MENOS ESPACIO ENTRE ELEMENTOS */
+    .grid {
+        gap: 8px !important;
+    }
+}
+
+
+
+/* ================= VACACIONES ================= */
+.btn-accion.historial {
+    background: linear-gradient(90deg, #00bfa5, #1de9b6);
+}
+
+/* HEADER */
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* GRID INFO */
+.grid-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card.mini {
+    padding: 15px;
+    border-radius: 12px;
+    background: #f4f6f8;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card.mini span {
+    font-size: 12px;
+    color: #777;
+}
+
+.card.mini h3 {
+    margin: 5px 0 0;
+}
+
+/* COLORES */
+
+
+.main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* HEADER */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-volver {
+    background: #6c757d;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* INFO */
+.info-box {
+    background: #e9ecef;
+    padding: 20px;
+    border-left: 4px solid #198754;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+/* FORM */
+.form-box {
+    margin-bottom: 25px;
+}
+
+.form-box h3 {
+    color: #198754;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+
+
+th,
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* BADGES */
+.badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    color: #000;
+}
+
+
+
+.alert {
+    background: #fff3cd;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.btn-editar {
+    background: #20c997;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.btn-eliminar {
+    background: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.form-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-simple {
+    background: #d0f0f6;
+    padding: 25px 30px;
+    border-radius: 12px;
+
+    /* 🔥 esto es la clave del diseño */
+    border-left: 5px solid #00796b;
+
+    max-width: 100%;
+}
+
+/* texto */
+.info-simple p {
+    margin: 12px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* etiquetas */
+.info-simple strong {
+    color: #2b2b2b;
+}
+
+.fila-pagada {
+    background-color: #e3f2fd;
+    /* azul suave */
+}
+
+.fila-pagada:hover {
+    background-color: #bbdefb;
+    /* un poco más fuerte al pasar el mouse */
+}
+
+.rojo {
+    color: #e53935;
+    font-weight: bold;
+}
+
+.normal {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* CARD CON LOGO */
+.card-logo {
+    position: relative;
+    overflow: hidden;
+}
+
+/* LOGO COMO MARCA DE AGUA */
+.logo-bg {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 200px;
+    /* tamaño */
+    opacity: 0.08;
+    /* transparencia */
+
+    pointer-events: none;
+}
+
+.logo-empresa {
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.15);
+    /* fondo suave */
+    backdrop-filter: blur(4px);
+
+    overflow: hidden;
+    /* 🔥 clave para recortar */
+}
+
+.logo-empresa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* 🔥 mantiene proporción */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    min-width: 180px;
+    /* 🔥 evita que lo aplaste */
+}
+
+/* 🔵 LOGOS CIRCULARES */
+.logo-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    min-width: 90px;
+    /* 🔥 evita que se encoja */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    /* 🔥 QUITA EL FONDO */
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 🔶 LOGO HORIZONTAL (INCOORIENTE) */
+.logo-horizontal {
+    height: 50px;
+    width: auto;
+
+    max-width: 260px;
+    /* 🔥 más espacio */
+
+    object-fit: contain;
+
+    display: block;
+}
+
+.logo-circle img,
+.logo-horizontal {
+    opacity: 0.7;
+    /* 🔥 ajusta entre 0.5 y 0.8 */
+}
+
+.deshabilitado {
+    background: #ccc;
+    color: #666;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+.btn.secondary {
+    background: #6c757d;
+    color: white;
+}
+
+/* CONTENEDOR */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* AGRUPAR BOTONES DERECHA */
+.nav-trabajadores {
+    display: flex;
+    gap: 5px;
+    /* 👈 pegaditos */
+}
+
+/* BOTONES PEQUEÑOS */
+.btn-small {
+    padding: 6px 10px;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+/* ANTERIOR */
+.btn-anterior {
+    background: #6c757d;
+    color: white;
+}
+
+/* SIGUIENTE (nuevo color 🔥) */
+.btn-siguiente {
+    background: #00b894;
+    color: white;
+}
+
+/* HOVER */
+.btn-siguiente:hover {
+    background: #019875;
+}
+
+.alerta-toast {
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    color: #0f5132;
+    font-size: 20px;
+    font-weight: bold;
+
+    padding: 18px 40px;
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    z-index: 9999;
+
+    animation: aparecer 0.5s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
